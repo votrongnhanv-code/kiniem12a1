@@ -1,0 +1,477 @@
+<!Doctype html>
+<html >
+<head>
+  <link rel="stylesheet" href="thanhvien.css">
+  <style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing : border-box;
+}
+.navbar {
+  /* Cấu trúc: linear-gradient(màu phủ, màu phủ), url("đường-dẫn-ảnh") */
+  background-image: 
+  linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                    url("lop.jpg");
+                    
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height:700px;
+}
+
+.navbar ul{
+  list-style: none;
+  padding: 0px;
+  margin: 0px ;
+  display: flex;
+  
+}
+.navbar ul li{
+  flex: 1;
+  text-align: center;
+  
+}
+.navbar ul li a{
+  text-decoration: none;
+  color:  white;
+  padding: 14px 20px;
+  display: block;
+}
+.navbar ul li a :hover{
+  
+}
+.tieude{
+  text-align: center;
+}
+.class-info{
+  display : flex;
+  
+}
+.logo {
+  border: 1px solid black;
+  margin-left: 25%;
+  margin-top: 50px;
+  width:100px;
+  height: 100px;
+}
+
+.info {
+  margin-top: 50px;
+  margin-left: 5px;
+}
+.loichuc{
+  margin-top: 50px;
+}
+/**
+.mem{
+  display: grid;
+  
+  grid-template-columns: repeat(4, 1fr);
+
+
+  gap: 20px;
+
+
+  justify-items: center;
+
+padding: 20px;
+}
+.card{
+  border: 1px solid black;
+  width: 70px;
+  height: 100px;
+  margin: 50px;
+  background-image: url();
+  object-fit: cover;
+  transition: background-image 0.20s;
+}
+.card:hover{
+  background-image: url();
+}*/
+/* Container bao quanh 39 người */
+.mem-container {
+  display: grid;
+  /* Tự động chia cột: mỗi cột tối thiểu 200px, tự dãn đều */
+  grid-template-columns: 300px 300px 300px 300px;
+  gap: 20px; /* Khoảng cách giữa các ảnh */
+  padding: 40px;
+  background-color: #f4f4f4; /* Màu nền nhẹ cho khu vực ảnh */
+}
+
+/* Style cho từng card */
+.card {
+  position: relative;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Giúp ảnh không bị méo */
+  transition: transform 0.5s ease;
+}
+
+/* Lớp phủ chứa câu nói - Ẩn mặc định */
+.card-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.7); /* Màu tối mờ */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  opacity: 0; /* Ẩn đi */
+  transition: opacity 0.3s ease;
+}
+
+/* Hiệu ứng khi di chuột vào */
+.card:hover .card-overlay {
+  opacity: 1; /* Hiện chữ */
+}
+
+.card:hover img {
+  transform: scale(1.1); /* Phóng to ảnh nhẹ */
+}
+
+.quote {
+  font-style: italic;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffeb3b; /* Màu vàng cho nổi bật tên */
+}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html" style="font-size: 30px;background:#C0C0C0;
+      color:white;
+      padding:6px 2px;
+      border-radius:30px;">Trang Chủ</a></li>
+      <li><a href="lop10.html"></a></li>
+      <li><a href="#"></a></li>
+      <li><a href="#"></a></li>
+    </ul>
+    <div class="loichuc" style="padding-top: 350px;
+    padding-right: 50px;
+    padding-left: 50px;
+    color: white;
+    font-size: 20px;">
+    <p>"Gửi Cô, người thuyền trưởng thầm lặng của chúng em suốt 3 năm qua. Cảm ơn Cô vì không chỉ dạy cho chúng em những con chữ, mà còn dạy cách làm người, cách bao dung và kiên nhẫn với chính bản thân mình. 1000 ngày qua, có những lúc chúng em bồng bột, khiến Cô phải phiền lòng, nhưng sau cùng, sự nghiêm khắc và tình yêu của Cô chính là hành trang quý giá nhất để chúng em tự tin bước vào đời. Chúng em yêu và biết ơn Cô rất nhiều!"</p>
+  </div>
+  </nav>
+
+  <div class="class-info">
+    <div class="logo">
+      <img src="co.jpg" alt="Logo Trường" width="100px" height="100px"; style="margin-bottom:0px">
+    </div>
+    <div class="info">
+      <h1>Phạm Thị Chi </h1>
+      <p>Lớp: <strong>12A1</strong></p>
+      <p>Sĩ số: 39 thành viên</p>
+    </div>
+  </div>
+
+  
+
+  <div class="mem-container">
+    
+    <div class="card">
+      <img src="phúc.jpg" alt="Tên Bạn 1">
+      <div class="card-overlay">
+        <p class="quote">"Thời gian trôi qua thật nhanh, chúng ta đã cùng nhau trải qua biết bao kỷ niệm dưới mái trường này. Cảm ơn các bạn vì đã luôn là những người bạn tốt, cùng nhau học tập, vui chơi và chia sẻ mọi buồn vui."</p>
+        <h3 class="name">Bùi Thị Phúc</h3>
+      </div>
+    </div>
+
+    <div class="card">
+        <img src="Phương Trâm.jpg" alt="Tên Bạn 2">
+        <div class="card-overlay">
+          <p class="quote">"3 năm tuy không ngắn cũng không dài nhưng nó giúp mình có được nhiều kỉ niệm với các bạn và thầy cô,cảm ơn các bạn vì đã là 1 phần thanh xuân của mình"</p>
+          <h3 class="name">Đặng Nguyễn Phương Trâm </h3>
+        </div>
+      </div>
+    
+    <div class="card">
+      <img src="quy.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Cảm ơn tập thể lớp vì đã cùng nhau trải qua biết bao kỷ niệm vui buồn. Dù sau này mỗi người một hướng, mong rằng chúng ta vẫn luôn nhớ về nhau với những ký ức thật đẹp. Chúc cả lớp luôn mạnh khỏe, học tập tốt và đạt được ước mơ của mình."</p>
+        <h3 class="name">Nguyễn Thị Tường Quy </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="vy.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúng ta gặp nhau vào một ngày chí hạ, từ xa lạ mà bước vào thanh xuân của nhau. Tuổi trẻ rực lên như pháo hoa đêm, ngắn ngủi nhưng đủ sáng để theo ta suốt những năm tháng sau này. Mong mỗi người giữ được ánh sáng của riêng mình, để một ngày gặp lại vẫn có thể mỉm cười như thuở niên thiếu.
+"</p>
+        <h3 class="name">Lê Phương Vy</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="hậu.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúc tập thể 12a1 ngày càng thành công hơn nữa trên con đường sắp tới đạt được những điểm cao trong những cuộc thi quan trọng và  đoàn kết về mọi hoạt động hoàn thành tốt trên mọi phương diện."</p>
+        <h3 class="name">Nguyễn Thị Xuân Hậu </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="thơ.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Ba năm, một khoảng thời gian không dài nhưng đủ để biến những người xa lạ từ nhiều nơi trở thành một tập thể đầy kỷ niệm. Từ những ngày đầu bỡ ngỡ đến lúc cùng nhau làm nhóm, cùng chỉ nhau những bài kiểm tra hay cười đùa chí chóe trong lớp,...tất cả đã dệt nên thanh xuân rất riêng của 12A1 chúng ta. Mình sẽ nhớ mãi những kỉ niệm đẹp cùng nhau. Yêu tất cả các bạn"</p>
+        <h3 class="name">Phạm Nguyễn Ý Thơ</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="nam.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Mới đây thôi mà chúng ta đã trải qua 3 năm gắn bó học tập cùng với nhau.Tuy không phải là khoảng thời gian quá dài hay quá ngắn mà đủ để chúng ta cùng nhau có những kỉ niệm thanh xuân thật đáng nhớ. Mình mong các bạn sẽ luôn thành công trên con đường mà mình lựa chọn và luôn có trong mình một mục tiêu để mình phấn đấu."</p>
+        <h3 class="name">Nguyễn Trung Nam </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="khánh hân.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Quãng đường thanh xuân của chúng ta sắp khép lại bằng những ngày tháng nhiều thử thách nhưng cũng rất đáng nhớ. Trước mắt là kỳ thi quan trọng, sau lưng là biết bao kỷ niệm của tuổi học trò hồn nhiên, trong trẻo. Hãy cố gắng thêm một chút nữa thôi, tin vào bản thân, tin vào những gì mình đã nỗ lực suốt bao năm qua"</p>
+        <h3 class="name">Nguyễn Thị Khánh Hân</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="nghĩa.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Năm cuối rồi, chúc gia đình mình ngày càng đoàn kết, vui vẻ, giúp đỡ lẫn nhau trong học tập và cuộc sống, mãi là người 1 nhà nhé
+"</p>
+        <h3 class="name">Võ Kế Nghĩa</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="nhung.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Cảm ơn vì đã cùng nhau đi qua những năm tháng thanh xuân đáng nhớ.
+Dù sau này mỗi người một hướng, mong cấp 3 sẽ mãi là ký ức đẹp trong tim của mỗi ngườ"</p>
+        <h3 class="name">Lê Thị Hồng Nhung </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="kiệt.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Kính thưa hội dãy gần cửa và hội xa cửa tôi xin chân thành cảm ơn 2 hội đã có mặt chung vui với tôi 3 năm qua chúc các anh chị em cô gì chú bác có những kỉ niệm đẹp bên nhau"</p>
+        <h3 class="name">Bạch Nguyễn Gia Kiệt</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="linh.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">Gửi tập thể lớp 12A1,
+Ba năm không quá dài nhưng đủ để tạo nên một thanh xuân đáng nhớ của 39 thành viên dưới sự dẫn dắt tận tình của cô Chi. Chúc tất cả các bạn thật bình tĩnh, tự tin, đạt kết quả tốt trong kỳ thi quan trọng sắp tới và thành công trên con đường mình đã chọn. Mong rằng tình bạn 12A1 sẽ luôn được giữ mãi, dù thời gian có trôi xa.</p>
+        <h3 class="name">Trần Nguyễn Đan Linh</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="quên tên mất.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Gửi tập thể lớp 12A1,
+Ba năm không quá dài nhưng đủ để tạo nên một thanh xuân đáng nhớ của 39 thành viên dưới sự dẫn dắt tận tình của cô Chi. Chúc tất cả các bạn thật bình tĩnh, tự tin, đạt kết quả tốt trong kỳ thi quan trọng sắp tới và thành công trên con đường mình đã chọn. Mong rằng tình bạn 12A1 sẽ luôn được giữ mãi, dù thời gian có trôi xa."</p>
+        <h3 class="name">Huỳnh Tạ Thanh Nhã  </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="khoa thanh.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúc tập thể lớp chúng ta luôn đoàn kết, gắn bó và đồng hành cùng nhau trong suốt chặng đường học tập. Mỗi ngày đến lớp không chỉ là nơi tiếp thu kiến thức mà còn là cơ hội để sẻ chia niềm vui, lưu giữ những khoảnh khắc đáng nhớ bên thầy cô và bạn bè. "</p>
+        <h3 class="name">Lê Thanh Khoa </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="hoàn.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Hơn 1000 ngày dưới mái trường, từ xa lạ thành những mảnh ghép không thể thiếu, với bao bài học khó, rung động đầu đời và kỷ niệm không quên."</p>
+        <h3 class="name">Võ Hữu Hoàn  </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="tiên.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Cảm ơn vì đã cùng nhau học chung một lớp, cùng cười, cùng mệt và cùng trưởng thành.
+Mai này mỗi người một con đường, nhưng lớp mình sẽ luôn là ký ức thật đẹp trong tim.
+Cảm ơn vì đã xuất hiện trong thanh xuân của mình."</p>
+        <h3 class="name">Phạm Trương Thùy Tiên  </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="khoa minh.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Ba năm không dài nhưng đủ để trở thành kỷ niệm đẹp của tuổi học trò. Dù mai này mỗi người một hướng, mong rằng chúng ta sẽ luôn nhớ về 12A1 với thật nhiều yêu thương và tự hào. Chúc tất cả vững bước và thành công trên con đường phía trước
+"</p>
+        <h3 class="name">Trưong Minh Khoa </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="thi.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Vậy là thời gian học chung của tụi mình cũng sắp kết thúc. Mỗi người rồi sẽ đi theo con đường riêng, mong rằng ai cũng làm được điều mình muốn. Dù sau này có gặp lại hay không, thì quãng thời gian này vẫn là một kỷ niệm đáng nhớ.
+"</p>
+        <h3 class="name">Lê Anh Thy </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="quyên.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Mong rằng ai cũng giữ được tinh thần tích cực, chăm chỉ học tập và đạt được kết quả như mong muốn.
+Chúc tất cả mọi người luôn học tốt và vững bước trên con đường phía trước."</p>
+        <h3 class="name">Phạm Thành Thanh Quyên </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="nhi.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Mình biết đây là giai đoạn mà mỗi chúng ta đều phải nỗ lực rất nhiều, đi kèm với đó là không ít áp lực và lo lắng, bởi đây là kỳ thi quan trọng nhất trong quãng đời học sinh. Vì vậy, hãy cứ bình tĩnh, tin vào bản thân và làm hết sức mình nhé. Chúc tất cả các bạn 12A1 đậu NV1. Cố lên nha! ♥️♥️"</p>
+        <h3 class="name">Trương Thị Yến Nhi </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="trâm.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Các baby A1 ơi!! Chặn đường chúng ta đã sắp kết thúc r .Mình chúc các bạn đạt được điều các bạn mong muốn trong tương lai và sống zui zẻ hạnh phúc nhé !"</p>
+        <h3 class="name">Lưu Bích Trâm </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="trạng.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"12A1 thân yêu, 39 con người – 39 cá tính – nhưng chung một quãng thanh xuân thật đẹp. Chúc cả lớp luôn đoàn kết, vững vàng trước kỳ thi sắp tới và tự tin bước vào chặng đường mới. Dù sau này mỗi người một nơi, mong rằng chúng ta vẫn luôn nhớ về nhau với thật nhiều kỷ niệm. Cảm ơn cô Chi vì đã luôn tận tâm đồng hành cùng lớp suốt thời gian qua."</p>
+        <h3 class="name">Nguyễn Ngọc Trạng </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="hoàng.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chặng đường cuối rồi, có mệt mỏi, có áp lực nhưng cũng đầy kỷ niệm. Mong cả lớp luôn cố gắng hết mình, tin vào bản thân và trân trọng quãng thời gian cuối cấp này. Cùng nhau về đích thật đẹp nhé!"</p>
+        <h3 class="name">Nguyễn Vũ Hoàn </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="hân.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúc tập thể lớp 12 luôn vững tin, đoàn kết và hết mình trong chặng đường cuối cùng của thời học sinh.
+Mong rằng những nỗ lực hôm nay sẽ trở thành kỷ niệm đẹp mai sau.
+Tự tin bước tiếp, 12 nhé – phía trước là tương lai đang chờ!"</p>
+        <h3 class="name">Nguyễn Bảo Hân </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="nữ.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Cảm ơn vì đã cùng nhau đi qua những năm tháng không thể quên. Dù mai này mỗi người một con đường, mong rằng ký ức về lớp mình sẽ luôn ở lại, ấm áp và trọn vẹn. Chúc cả lớp vững tin, bình tĩnh và đạt được ước mơ phía trước 💙"</p>
+        <h3 class="name">Nguyễn Thị Thanh Nữ </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="my.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúc mỗi thành viên 12A1 luôn vững tin, bình tĩnh và bản lĩnh trong những kỳ thi sắp tới. Mong rằng sau này, khi nhìn lại, chúng ta sẽ mỉm cười và nói: “Tuổi trẻ của mình đã từng rất đẹp – vì có 12A1.” 💗💗💗
+"</p>
+        <h3 class="name">Phan Nguyễn Diễm My </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="trọng.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Không có gì muốn nói"</p>
+        <h3 class="name">Nguyễn Văn Trọng</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="nhân.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Tôi đau lưng quá "</p>
+        <h3 class="name">Võ Trọng Nhân</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="thịnh.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Thanh xuân giống như một cơn mưa rào, dù cho bạn từng bị cảm lạnh vì tắm mưa thì bạn vẫn muốn được đắm mình trong cơn mưa ấy lần nữa"</p>
+        <h3 class="name">Lê Quang Thịnh</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="hòa.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Mới đó mà đã sắp rời xa mái trường cấp 3 này.Mai đây mỗi người một con đường, một ước mơ riêng để theo đuổi.Mong rằng tập thể lớp luôn giữ được sự chân thành, gắn bó như những ngày còn ngồi chung lớp.Chúc mọi người đều thành công trên con đường mình đã chọn."</p>
+        <h3 class="name">Lê Thị Mỹ Hóa </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="H.nhân.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Vậy là chỉ còn vài tháng nữa là xa nhau ròi, chắc hẳn ai cũng có lựa chọn và mục đích riêng của mình, nhưng dù có đi xa đến đâu thì chúng ta vẫn mãi là một phần thanh xuân đẹp nhất của nhau. Sau này nhất định phải thật thành công nhaaa các bạn của toii, mĩm trong taii🥰🥰🥰"</p>
+        <h3 class="name">Trương Nguyễn Hồng Nhân  </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="diệu.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Cảm ơn các bạn thời gian qua đã đồng hành cùng nhau vượt qua bao thử thách nhưng chúng ta vẫn là một tập thể đoàn kết hi vọng chúng ta sẽ mãi đoàn kết và yêu thương nhau"</p>
+        <h3 class="name">Trần Thị Diệu </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="hiền.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"3 năm là khoảng thời gian chúng taa được gặp gỡ được vui đùa cùng nhau chính là khoảng thời gian hạnh phúc nhất của học tuổi học trò .Cuối cùng mình mong rằng thời gian sau sau nữa chúng taa vẫn dữ được tình bạn này nhá cả lớp🥰"</p>
+        <h3 class="name">Lê Thị Thanh Hiền </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="chi.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúc cả lớp luôn giữ được nhiệt huyết tuổi trẻ, không ngừng nỗ lực để chạm tới ước mơ của riêng mình."</p>
+        <h3 class="name">Phạm Thị Kim Chi </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="Khánh vy.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Hết năm nay là thoát xác rồi, không còn phải nhìn mặt nhau mỗi ngày nữa. Nhưng nói thật là không có cái lớp này thì đời học sinh của tao cũng nhạt lắm. Chúc anh em ra đời bớt bị 'đời vả', sớm giàu để còn mời tao đi ăn. Đừng có block nhau là được!"</p>
+        <h3 class="name">Trần Thị Khánh Vy </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="thảo.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Người ta nói cấp 3 là năm tháng đẹp nhất đời người. Mình cũng cho rằng điều đó là đúng bởi lẻ mình đã gặp được các cậu, những người bạn tuyệt vời đã làm thanh xuân của mình rực rỡ hơn bao giờ hết. Cảm ơn các cậu, iu các cậu"</p>
+        <h3 class="name">Phạm Thị Thanh Thảo </h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="vân.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Chúc lớp mình mang theo tinh thần đoàn kết và nhiệt huyết của tuổi 18 để chinh phục tương lai. Chúc lớp mình mang theo tinh thần đoàn kết và nhiệt huyết của tuổi 18 để chinh phục tương lai,chúc tất cả chúng ta đủ mạnh mẽ để bước tiếp và đủ dịu dàng để nhớ về nhau,cảm ơn vì đã là 1 phần thanh xuân của nhau mãi iuuu🥰"</p>
+        <h3 class="name">Lê Huyền Thảo Vân </h3>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="anhkiet.jpg" alt="Tên Bạn 2">
+      <div class="card-overlay">
+        <p class="quote">"Một người bạn đã rời khỏi con tàu A1 và từ tìm được con đường của riêng mình. +1 respect 👍 "</p>
+        <h3 class="name">Lê Anh Kiệt </h3>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+ <meta charset="UTF-8">
+  <title>12A1 - Trang mới</title>
+  <style>
+    html{scroll-behavior:smooth;} /*giúp các bạn lướt đi mượt mà hơn*/
+    html, body {
+
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+    body{scroll-behavior:smooth}
+
+    /* HEADER */
+    header{
+      position:fixed;
+      top:0;left:0;right:0;
+      height:90px;
+      background-image: url("dautrang.jpg");
+      background-size:cover;
+      background-repeat:no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 30px;
+      z-index:1000;
+    }
+    .textheader{margin-top:200px;
+     color:white; }
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      color:#fff;
+      font-size:22px;
+      font-weight:bol;
+    }
+    .avatar{
+       background-size:contain;
+          background-size:cover;
+      width:60px;height:60px;
+      border-radius:50%;
+      background-image: url("logo.jpg");
+    }
+    nav a{
+      color:#fff;
+      margin-left:60px;
+      margin-right:20px;
+      text-decoration:none;
+      font-size:20px;
+    }
+
+    /* SECTION FULL */
+    section{
+      width:100vw;
+            background-size: cover;
+      min-height:100vh;
+      position:relative;
+      padding-top:0px;
+    }
+
+    /* SECTION 1 */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr ;
+    }
+   
+    button{
+      background:#9966FF;
+      color:white;
+      padding:12px 26px;
+      border-radius:30px;
+      font-size:14px;
+      cursor:pointer;
+      text-decoration:none;
+      transition: .3s;
+        }
+
+      button:hover{
+    background:#9966CC;
+    transform:scale(1.08);
+}
+  
+    .hero-img{
+        position: relative;
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 1),
+            rgba(0, 0, 0, 0)
+        ),
+        url("anhbia1.jpg");
+    margin-top: 60px;
+    background-size:contain;
+          background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+      width: 100%;
+    }
+    .hero-text{
+  position: absolute;
+  top: 50%;
+  left: 80px;
+  transform: translateY(-50%);
+  color: white;
+  max-width: 500px;
+}
+
+.hero-text h1{
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero-text p{
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+
+    /* SECTION 2 */
+    .years{
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      gap:100px;
+      height:1500%;
+      margin-top:100px;
+    }
+    .year-box{text-align:center}
+    .img1{
+      background-size: contain;
+      background-size: cover;
+      width:260px;height:260px;
+      background-image: url("lop.jpg");
+      margin-bottom:18px;
+      transition: transform 0.20s;
+    }
+.img2{
+      width:260px;height:260px;
+        background-size: contain;
+      background-size: cover;
+      background-image: url("lop11.jpg");
+      margin-bottom:18px;
+      transition: transform 0.20s;
+    }
+    .img3{
+      width:260px;height:260px;
+        background-size: contain;
+      background-size: cover;
+      background-image: url("lop12.jpg");
+      margin-bottom:18px;
+      transition: transform 0.20s;
+    }
+
+    /* SECTION 3 */
+    .achievement{
+      display:grid;
+      grid-template-columns:1fr 2fr;
+      gap:60px;
+      padding: 0 80px 80px ; 
+    }
+    .big-img{
+       background-size:contain;
+          background-size:cover;
+      width:320px;height:320px;
+     background-image: url("2vodich.jpg");
+      margin-bottom:16px;
+    }
+    .small-list{
+      display:grid;
+
+      grid-template-columns:repeat(3,180px);
+      gap:80px;
+    }
+    .small-img1{
+     background-size:contain;
+          background-size:cover;
+      margin-left:50px;
+      width:160px;height:160px;
+      background-image: url("giainhi.jpg");
+    }
+.small-img2{ 
+  background-size:contain;
+          background-size:cover;
+      margin-left:50px;
+      width:160px;height:160px;
+      background-image: url("giainhat.jpg");
+    }
+    .small-img3{ 
+      background-size:contain;
+          background-size:cover;
+      margin-left:50px;
+      width:160px;height:160px;
+     background-image: url("hsg.jpg");
+    }
+    .small-img4{
+     background-size:contain;
+          background-size:cover;
+      margin-left:50px;
+      width:160px;height:160px;
+      background-image: url("hoikhoe.jpg");
+    }
+    .small-img5{
+     background-size:contain;
+          background-size:cover;
+      margin-left:50px;
+      width:160px;height:160px;
+     background-image: url("thinhtu.jpg");
+    }
+    .small-img6{ 
+      background-size:contain;
+      background-size:centre;
+          background-size:cover;
+      margin-left:50px;
+      width:160px;height:160px;
+      background-image: url("hangtram.jpg");
+    }
+    /* SECTION 4 */
+    .school{
+      height:100%;
+      position:relative;
+    }
+    .left,.right{
+      
+      display:flex;
+      align-items:center;
+      gap:20px;
+    }
+    .left{top:240px;left:120px;margin-left:80px; padding : 0}
+    .right{top:440px;right:120px; margin-bottom: 30px; margin-left: 780px}
+    .round1{
+       background-size:contain;   background-size:cover;
+      width:240px;height:240px;
+      border-radius:20px;
+      background-image: url("co.jpg");
+      margin-bottom: 50px;
+    }
+    .round2{
+                background-size:cover;            background-size:contain;        
+      width:240px;height:240px;
+      border-radius:20px;
+      background-image: url("truong.jpg");
+      margin-bottom: 50px;
+    }
+
+    /* FOOTER */
+    footer{
+      height:90px;
+      background-color:#1ab7ea;
+      display:flex;
+      align-items:center;
+      padding-left:30px;
+      font-size:16px;
+      margin-top:50px;
+    }
+    .truonglop{
+      padding : 0;
+    }
+    
+    
+    
+    .img1:hover {
+      transform: translateY(-15px);
+    }
+    .img2:hover {
+      transform: translateY(-15px);
+    }
+    .img3:hover {
+      transform: translateY(-15px);
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo " href="#ve">
+    <div class="avatar" id="ve"></div>
+    12A1<br>Mãi chung một nhà 
+  </div>
+  <nav>
+    <a href="#namhoc">Năm học  </a>
+    <a href="#thanhtuu">Thành tích      </a>
+    <a href="#truonglop">Trường lớp     </a>
+  </nav>
+</header>
+
+<!-- PHẦN 1 -->
+<section class="hero">
+
+ <div class="hero-img">
+
+  <div class="hero-text">
+    <h1>12A1</h1>
+    <p>
+      Ba năm – một hành trình – vô vàn kỷ niệm.  
+      Nơi chúng ta cùng học, cùng cười và cùng lớn lên 💙<br>
+      Hãy cùng nhìn lại những người đã cùng chúng ta đi quãng đường đẹp nhất thanh xuân nhé:>
+    </p>
+
+    <button onclick="location.href='thanhvien.html'">
+      Thành viên
+    </button>
+  </div>
+
+</div>
+
+
+</section>
+
+<!-- PHẦN 2 -->
+<section id="namhoc">
+  <h2 style="text-align:center;margin-top:200px;">Năm học</h2>
+  <div class="years">
+    <div class="year-box1">
+      <div class="img1"></div>
+      <div style="text-align:center"> 10A1<br>2023-2024</div>
+    </div>
+    <div class="year-box2">
+      <div class="img2"></div>
+      <div style="text-align:center">11A1<br>2024-2025</div>
+    </div>
+    <div class="year-box3">
+      <div class="img3"></div>
+      <div style="text-align:center">12A1<br>2025-2026</div>
+    </div>
+  </div>
+  <button class="thanhvien-button" onclick="location.href='trangkiniem.html'" style="margin-left:560px;margin-top: 50px;">Cùng khám phá nàoo!</button>
+
+</section>
+
+<!-- PHẦN 3 -->
+<section id="thanhtuu">
+  <h2 style="margin:70px">Thành tích</h2>
+  <div class="achievement">
+    <div>
+      <div class="big-img"></div>
+      <p>Vô địch 2 lần giải bóng chuyền nữ cấp trường</p>
+    </div>
+    <div class="small-list">
+      <div><div class="small-img1" ></div><SPAN class="abc" style="Margin-top:30px" > Giải nhì văn nghệ hội trại năm 2025</SPAN></div>
+      <div><div class="small-img2"></div><SPAN class="abc" style="Margin-top:30px"> Giải nhất thi đua </SPAN></div>
+      <div><div class="small-img3"></div><SPAN class="abc" style="Margin-top:30px">3 giải học sinh <br>giỏi cấp tỉnh</SPAN></div>
+      <div><div class="small-img4"></div><SPAN class="abc" style="Margin-top:30px">13 giải nhất hội khỏe phụ đổng</SPAN> </div>
+      
+      <div><div class="small-img5"></div><SPAN class="abc" >Giải nhất trong lòng anh Thịnh tu</SPAN></div>
+      <div><div class="small-img6"></div><SPAN class="abc">Và hàng trăm giải thưởng khác</SPAN></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHẦN 4 -->
+<section id="truonglop" class="school">
+  <h2 style="text-align:center;margin-bottom:70px; ">Ngôi trường và Giáo Viên</h2>
+
+  <div class="left">
+    <div class="round1"></div>
+  
+    <p> <b>Phạm Thị Chi</b><br>Một cô giáo hiền lành,xinh đẹp và đầy tài năng.Cô là một người trẻ mang đầy năng lượng tích cực,không ngừng phát triển,do đó cô là người cô là người mẹ thứ 2 mà học sinh đều yêu mến 🌷.</p>
+  </div>
+
+  <div class="right">
+    <h4>Trường THPT số 3 An Nhơn</h4>
+    <div class="round2"></div>
+  </div>
+</section>
+
+<footer>Contact:   votrongnhanv@gmail.com</footer>
+
+</body>
+</htm> 
+
+
+
+
+
+
+
+

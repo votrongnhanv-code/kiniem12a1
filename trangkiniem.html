@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sổ Lưu Niệm</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        html{scroll-behavior:smooth;}
+      body{scroll-behavior:smooth}   
+         .preview {
+    width: 360px;
+    height: 255px;
+    transform: rotate(-0deg);
+    
+    margin-top: 0px;
+    overflow: hidden;
+  }
+  .preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+  }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: repeating-linear-gradient(
+                #f5f0e8,
+                #f5f0e8 29px,
+                #d4c8b0 29px,
+                #d4c8b0 30px
+            );
+            font-family: 'Segoe UI', 'Comic Sans MS', cursive, sans-serif;
+            min-height: 100vh;
+            padding: 20px 10px;
+        }
+
+        
+.header{
+background:#d5d9dc;
+padding:20px 400px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:700px;
+margin:0 auto;
+border-radius:40px;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+position:fixed;
+top:15px;
+left:50%;
+transform:translateX(-50%);
+z-index:999;
+}
+
+.logo{
+font-size:12px;
+font-weight:bold;
+color:#333;
+}
+
+.nav-tabs{
+display:flex;
+gap:30px;
+}
+
+.tab{
+background:#89a8be;
+color:white;
+border-radius:30px;
+font-size:14px;
+cursor:pointer;
+text-decoration:none;
+transition:.3s;
+}
+
+.tab:hover{
+background:#6b8ca5;
+transform:scale(1.08);
+}
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .title-box {
+            background-attachment:centre;
+              background-size: contain;
+              background-repeat:no-repeat;
+      background-size:cover;
+            background-image: url("anhbia2.jpg");
+            color: white;
+            padding: 230px 10px 300px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 0px;
+            margin-bottom: 60px;
+            box-shadow: 0 4px 12px rgba(255,68,68,0.3);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+       .timeline {
+        width:100%;
+    position: relative;
+    padding: 50px 0;
+}
+.timeline-item.left .note {
+    right: -400px;
+    text-align: left;
+}
+
+.timeline-item.right .note {
+    left: -210px;
+    text-align: right;
+}
+
+
+/* Trục giữa */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: #2c3e50;
+    transform: translateX(-50%);
+}
+/* Chữ bên cạnh hình */
+.timeline-note{
+    position: relative;
+    margin-bottom: 0px;
+    width: 100%;
+    display: flex;  
+    justify-content: flex-start;
+    padding-right: %;
+}
+.text-box.right{
+    position: absolute;
+    left: calc(50% + 60px); /* cách trục giữa */
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 400px;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #2c3e50;
+    background: rgba(255,255,255,0.6);
+    padding: 12px 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.text-box.left{
+    position: absolute;
+    right: calc(50% + 60px); /* cách trục giữa */
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 550px;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #2c3e50;
+    background: rgba(255,255,255,0.6);
+    padding: 12px 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+
+
+/* Item chung */
+.timeline-item {
+    position: relative;
+    margin-bottom: 140px;
+    width: 100%;
+    display: flex;
+}
+
+/* Item trái */
+.timeline-item.left {
+    justify-content: flex-end;
+    padding-right: 55%;
+}
+
+/* Item phải */
+.timeline-item.right {
+    justify-content: flex-start;
+    padding-left: 55%;
+}
+
+/* Wrapper ảnh */
+.photo-wrapper {
+    position: relative;
+}
+
+/* Dây treo */
+.thread {
+    position: absolute;
+    width: 2px;
+    background: #2c3e50;
+    left: 50%;
+    top: -110px;
+    height: 110px;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+/* Ghim */
+.pin {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #e74c3c;
+    border-radius: 50%;
+    top: -118px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+        .pin {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background: #e74c3c;
+            border-radius: 50%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.3), inset 0 1px 2px rgba(255,255,255,0.5);
+            z-index: 10;
+            top: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .pin::before {
+            content: '';
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #c0392b;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .thread {
+            position: absolute;
+            width: 2px;
+            background: #2c3e50;
+            left: 50%;
+            transform: translateX(-1px);
+            z-index: 1;
+        }
+
+        .photo-box {
+            
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .photo-box:hover {
+            transform: scale(1.3) !important;
+        }
+
+        .photo-box::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: rgba(255,255,255,0.8);
+            font-size: 13px;
+            text-align: center;
+            pointer-events: none;
+        }
+
+        .photo-box.has-image::after {
+            display: none;
+        }
+
+        .note {
+            position: absolute;
+            font-size: 13px;
+            line-height: 1.4;
+            color: #2c3e50;
+            max-width: 180px;
+            font-style: italic;
+        }
+
+        .timeline-item.left .note {
+            right: -350px;
+            margin-bottom: 100px;
+            text-align: left;
+        }
+
+        .timeline-item.right .note {
+            left: -500px;
+            text-align: right;
+        }
+
+        /* Specific photo styles */
+        #photo1 {
+            width: 360px;
+            height: 250px;
+            transform: rotate(-8deg);
+            background-image: url("hinh1.jpg");
+        }
+
+        #photo2 {
+            width: 370px;
+            height: 270px;
+            transform: rotate(5deg);
+             background-image: url("hinh2.jpg");
+        }
+
+        #photo3 {
+            width: 360px;
+            height: 245px;
+            transform: rotate(-6deg);
+        }
+
+        #photo4 {
+            width: 360px;
+            height: 250px;
+            transform: rotate(7deg);
+        }
+
+        #photo5 {
+            width: 100%;
+            max-width: 500px;
+            height: 240px;
+            transform: rotate(-2deg);
+            margin: 0 auto;
+            display: block;
+        }
+
+        .large-item {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .large-item .note {
+            position: static;
+            margin-top: 20px;
+            text-align: center;
+            max-width: 100%;
+        }
+
+        .section-title {
+            background: #89a8be;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            margin: 80px 0 60px;
+            font-size: 22px;
+            font-weight: bold;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        /* Grade 11 specific photos */
+        #photo6 {
+            width: 200px;
+            height: 355px;
+            transform: rotate(6deg);
+        }
+
+        #photo7 {
+            width: 350px;
+            height: 340px;
+            transform: rotate(-7deg);
+        }
+
+        #photo8 {
+            width: 300px;
+            height: 320px;
+            transform: rotate(5deg);
+        }
+        #photo19 {
+            width: 350px;
+            height: 265px;
+                transform: rotate(5deg)}
+
+        #photo9 {
+            width: 380px;
+            height: 360px;
+            transform: rotate(-4deg);
+        }
+
+        #photo12-1 {
+            width: 400px;
+            height: 250px;
+            transform: rotate(7deg);
+        }
+
+        #photo12-2 {
+            width: 345px;
+            height: 240px;
+            transform: rotate(-6deg);
+        }
+
+        #photo12-3 {
+            width: 360px;
+            height: 255px;
+            transform: rotate(-8deg);
+        }
+
+#photo12-4 {
+    width: 350px;
+    height: 245px;
+    transform: rotate(-90deg);
+}
+        
+
+     /* ===== LỆCH TRÁI – PHẢI RÕ RÀNG ===== */
+.timeline-item.left .photo-wrapper {
+    transform: translateX(-90px);
+}
+
+.timeline-item.right .photo-wrapper {
+    transform: translateX(90px);
+}
+
+/* Mobile vẫn lệch nhẹ, không ép về giữa */
+@media (max-width: 768px) {
+    .timeline-item.left,
+    .timeline-item.right {
+        padding: 0;
+        justify-content: center;
+    }
+
+    .timeline-item.left .photo-wrapper {
+        transform: translateX(-35px);
+    }
+
+    .timeline-item.right .photo-wrapper {
+        transform: translateX(35px);
+    }
+
+    .photo-box {
+        transform: rotate(0deg);
+    }
+}
+
+            .header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        
+        <div class="nav-tabs">
+            <div class="tab" ><a href="index.html" style="background:#89a8be;
+color:white;
+padding:10px 20px;border-radius:30px"><i class="fa fa-home"></i></a></div>
+            <div class="tab" ><a href="#lop10" style="text-decoration: none;background:#89a8be;
+color:white;
+padding:12px 26px;
+
+border-radius:30px;">10a1</a></div>
+            <div class="tab" ><a href="#lop11" style="text-decoration: none;background:#89a8be;
+color:white;
+padding:12px 26px;
+
+border-radius:30px;">11a1</a></div>
+            <div class="tab" ><a href="#lop12" style="text-decoration: none;background:#89a8be;
+color:white;
+padding:12px 26px;
+
+border-radius:30px;">12a1</a></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="title-box">
+            .
+        </div>
+  <div id="lop10" class="section-title">Lớp 10</div>
+        <div class="timeline">
+            <!-- Photo 1 -->
+            <div class="timeline-item left">
+                 <div class="text-box right"> Đây không chỉ là một tấm ảnh lưu niệm, mà là dấu mốc mở đầu cho hành trình chung của cả tập thể – nơi những con người xa lạ bắt đầu trở thành bạn bè, rồi dần dần thành kỉ niệm của nhau. Thời gian rồi sẽ trôi, lớp học sẽ thay đổi, mỗi người sẽ có một con đường riêng, nhưng khi nhìn lại bức ảnh này, ai cũng có thể nhớ về những ngày đầu còn bỡ ngỡ mà đầy hy vọng. Chính sự mộc mạc và chưa trọn vẹn ấy lại làm nên giá trị lâu dài của tấm hình: lưu giữ tuổi trẻ, lưu giữ khởi đầu, và lưu giữ tinh thần gắn kết của một tập thể vừa mới hình thành nhưng đã chung một điểm xuất phát.  </div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>                  
+                    <div class="photo-box" id="photo1" style="background-image: url('hinh1.jpg')";>
+                        <img id="img1" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                </div>
+            </div>
+            <!-- Photo 2 -->
+            <div class="timeline-item right">
+                <div class="text-box left">Bức ảnh ghi lại lần đầu tiên cả lớp cùng nhau đón sinh nhật của cô một khoảnh khắc rất đỗi ấm áp và đáng nhớ. Không còn sự bỡ ngỡ như những ngày đầu, trong khung hình là những nụ cười rạng rỡ, những cử chỉ tinh nghịch, gần gũi, cho thấy tập thể lớp đã thật sự gắn kết. Chiếc bánh sinh nhật nhỏ được nâng niu trên tay, nhưng lại mang ý nghĩa lớn: đó là tấm lòng, là sự quan tâm chân thành mà cả lớp dành cho cô</div>
+                <div class="photo-wrapper">
+                    <div class="pin" style="margin-top:80px;"></div>
+                   
+                    <div class="photo-box" id="photo2"  style="margin-top:80px;" style="background-image: url('hinh2.jpg')">
+                        <img id="img2" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="timeline-item left">
+                <div class="text-box right">  Học chiều là combo buồn ngủ max level. Trời thì oi, quạt quay đều đều, bụng vừa no xong là mắt cứ díp lại. Ngồi trong lớp mà đầu óc như trôi đi đâu đó, nghe thầy cô giảng mà chữ cứ… bay ngang tai.Nhưng buồn cười là cả lớp buồn ngủ cùng lúc mới thấy thương: người chống cằm, người cúi sát vở, người giả vờ chép bài cho tỉnh. Những buổi học chiều mệt mỏi ấy, sau này nghĩ lại lại thấy vừa buồn cười mà lại vừa thương các bạn</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                  
+                    <div class="photo-box" id="photo3" style="background-image: url('hinh3.jpg')">
+                        <img id="img3" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 4 -->
+            <div class="timeline-item right">
+                 <div class="text-box left"> Những trang sổ tay mở ra như một cuốn album ký ức thu nhỏ của cả lớp. Không phải là những bức ảnh được sắp xếp cầu kỳ, mà là những khoảnh khắc rất thật,giờ học đông đủ tiếng cười, những lần cùng nhau đi đâu đó, những gương mặt thân quen đứng sát lại gần nhau hơn theo thời gian. Từng mảnh giấy cắt dán, từng bức ảnh nhỏ được giữ lại không chỉ để “xem cho vui”, mà để ghi nhớ một quãng thanh xuân đã từng đi chung một con đường.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                  
+                    <div class="photo-box" id="photo4" style="background-image: url('hinh4.jpg')">
+                        <img id="img4" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                    </div>
+            </div>
+
+            
+        </div>
+
+        <!-- Section Title -->
+        <div id="lop11"  class="section-title">Lớp 11</div>
+
+        <div class="timeline">
+            <!-- Photo 5 -->
+            <div class="timeline-item right">
+                 <div class="text-box left">Ngày 20/11 năm ấy không chỉ là một dịp tri ân, mà còn trở thành một kỷ niệm gia đình, nơi tình thầy trò được giữ lại bằng những khoảnh khắc đời thường nhất.Mai này khi nhìn lại, có thể chẳng nhớ hết đã ăn món gì, đã nói chuyện gì, nhưng chắc chắn sẽ nhớ rất rõ cảm giác hôm ấy ấm, vui và khó quên một ngày 20/11 thật sự đi vào ký ức.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                 
+                    <div class="photo-box" id="photo6" style="background-image: url('hinh5.jpg')">
+                        <img id="img6" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Photo 7 -->
+            <div class="timeline-item left">
+                <div class="text-box right">Bức ảnh này mang một năng lượng rất khác rộn ràng, tự tin và đầy tinh thần “chúng ta là một tập thể”. Cả lớp đứng quây lại trước hiên nhà, ánh sáng chiều rọi xuống làm gương mặt ai cũng sáng hơn, nụ cười cũng rõ hơn. Những ngón tay cùng giơ số 1 không chỉ là một động tác tạo dáng, mà như một lời khẳng định: một lớp – một tập thể – một kỷ niệm chung.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                   
+                    <div class="photo-box" id="photo7" style="background-image: url('hinh6.jpg')">
+                        <img id="img7" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Photo 8 -->
+            <div class="timeline-item right">
+                <div class="text-box left">Hai bức ảnh ghi lại khoảnh khắc rạng rỡ của đội bóng chuyền nam và nữ mang đậm dấu ấn vinh quang tuổi trer .Đội nam đứng vai kề vai trong đồng phục thi đấu, toát lên sự bản lĩnh, tự tin và tinh thần đồng đội sau những trận đấu đầy nỗ lực; trong khi đó, đội nữ ngồi quây quần trên sân dưới nắng chiều, nụ cười tươi rói thể hiện sự gắn bó, hồn nhiên nhưng không kém phần quyết tâm. Thành tích giải Nhất của dooijd nữ  không chỉ là kết quả của kỹ thuật và thể lực, mà còn là minh chứng cho tinh thần đoàn kết, ý chí bền bỉ và niềm tự hào chung của tập thể ,một kỷ niệm đẹp, đáng nhớ trong hành trình thanh xuân học trò.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                  
+                    <div class="photo-box" id="photo8" style="background-image: url('hinh7.jpg')">
+                        <img id="img8" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Photo 9 -->
+            <div class="timeline-item left">
+                <div class="text-box right">Chuyến đi trải nghiệm của cả lớp là một kỷ niệm đẹp, ghi dấu những khoảnh khắc vui tươi và đầy ý nghĩa của tuổi học trò. Qua các hoạt động tập thể, chúng em không chỉ được thư giãn sau giờ học mà còn học cách đoàn kết, phối hợp và sẻ chia cùng nhau. Mỗi nụ cười, mỗi khoảnh khắc bên bạn bè đều trở thành ký ức khó quên trong hành trình trưởng thành. Chuyến đi ấy đã giúp tình bạn thêm gắn bó và để lại dư âm đẹp trong lòng mỗi thành viên của lớp.</div>
+                <div class="photo-wrapper"> 
+                    <div class="pin"></div>
+                    
+                    <div class="photo-box" id="photo9" style="background-image: url('hinh8.jpg')">
+                        <img id="img9" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                    
+                </div>
+            </div>
+             <!-- Photo 9 -->
+            <div class="timeline-item right">
+                <div class="text-box left ">Hội trại 26/3 là một dấu ấn đáng nhớ khi cả lớp cùng nhau cháy hết mình trong không khí sôi nổi và đoàn kết. Tiết mục múa được chuẩn bị công phu, thể hiện sự nỗ lực, sáng tạo và tinh thần trách nhiệm của từng thành viên. Giải Nhì đạt được không chỉ là phần thưởng xứng đáng cho những ngày tập luyện vất vả mà còn là niềm tự hào chung của tập thể lớp. Qua hoạt động này, chúng em thêm gắn bó, thấu hiểu nhau hơn và lưu giữ một kỷ niệm rực rỡ của thời học sinh.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                    
+                    <div class="photo-box" id="photo9" style="background-image: url('hinh9.jpg')">
+                        <img id="img9" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                </div>
+            </div>
+
+            
+    </div>
+     <div id="lop12" class="section-title">Lớp 12</div>
+
+        <div class="timeline">
+            <!-- Photo 6 -->
+            <div class="timeline-item right">
+                <div class="text-box left">Ngày 20/10 năm lớp 12 là dịp để các bạn nam gửi gắm tình cảm chân thành đến các bạn nữ trong lớp. Những món quà nhỏ và lời chúc giản dị thể hiện sự quan tâm, trân trọng và tinh tế của con trai dành cho con gái. Không khí lớp học vì thế trở nên ấm áp, gần gũi hơn, xóa đi mọi khoảng cách thường ngày. Đó là một khoảnh khắc đẹp, lặng lẽ nhưng đầy ý nghĩa trong những năm tháng học trò cuối cùng.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                  
+                    <div class="photo-box" id="photo12-1" style="background-image: url('hinh10.jpg')">
+                        <img id="img12-1" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 7 -->
+            <div class="timeline-item left">
+                <div class="text-box right">Khoảnh khắc cả lớp cùng nhau tổ chức sinh nhật cho cô trong năm cuối bên nhau trở thành một kỷ niệm thật đặc biệt và khó quên. Không cần quá cầu kỳ, chỉ cần sự hiện diện đầy đủ, những nụ cười và ánh mắt ấm áp cũng đủ làm buổi hôm ấy tràn ngập yêu thương. Đó là lần cuối chúng em còn được quây quần dưới mái lớp thân quen, cùng gửi đến cô những lời chúc chân thành nhất. Mai này mỗi người một hướng, nhưng ký ức về buổi sinh nhật ấy sẽ luôn ở lại như một dấu mốc dịu dàng của tuổi học trò.</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                   
+                    <div class="photo-box" id="photo12-2" style="background-image: url('hinh11.jpg')">
+                        <img id="img12-2" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 8 -->
+            <div class="timeline-item right">
+                <div class="text-box left">Các bạn nữ của lớp đã thi đấu hết mình và xuất sắc giành chức vô địch trong sự vỡ òa niềm vui. Chiến thắng ấy có được nhờ tinh thần quyết tâm, đoàn kết và sự nỗ lực không ngừng. Đặc biệt, sự cổ vũ nhiệt tình, hết mình của các bạn trong lớp đã tiếp thêm động lực lớn lao cho đội thi đấu. Khoảnh khắc ấy trở thành niềm tự hào chung và là kỷ niệm khó quên của tập thể lớp.
+</div>
+                <div class="photo-wrapper">
+                    <div class="pin"></div>
+                  
+                    <div class="photo-box" id="photo12-3" style="background-image: url('hinh12.jpg')">
+                        <img id="img12-3" style="display:none; width:100%; height:100%; object-fit:cover; border-radius:12px;">
+                    </div>
+
+                </div>
+            </div>
+             <div class="timeline-item left">
+                <div class="text-box right">Chỗ trống này không phải do thiếu mà là do mình muốn trong khoảng thời gian ngắn ngủi còn lại này chúng ta hãy cùng nhau hoàn thành cuốn sổ lưu giữ những kỉ niệm này bằng những những tấm ảnh tràn đầy thanh xuân của chúng ta nhé!!
+</div>
+ 
+        <div class="photo-wrapper">
+            <div class="pin"></div>
+            <label class="photo-box" style="cursor: pointer; display: block; min-height: 200px; margin-bottom: 50px; " id="photo12-3">
+                <input type="file" class="uploadInput" accept="image/*" style="display:none;">
+                <div class="preview">
+                    <img class="previewImage" style="max-width: 100%; display: none; border-radius: 5px;">
+                    <p class="placeholderText" style="text-align: center; color: #888;margin-top:110px">Hãy viết tiếp những kỉ niệm của chúng ta nhé</p>
+                </div>
+            </label>
+        </div>
+
+    <script >
+    // Lấy tất cả các ô input có class là uploadInput
+    const allInputs = document.querySelectorAll(".uploadInput");
+    
+    allInputs.forEach(input => {
+        input.addEventListener("change", function () {
+            const file = this.files[0];
+            if (file) {
+                const reader = new FileReader();
+                
+                // Tìm các thành phần img và p nằm cùng trong cụm label đó
+                const parent = this.closest('.photo-box');
+                const previewImage = parent.querySelector(".previewImage");
+                const placeholderText = parent.querySelector(".placeholderText");
+    
+                reader.onload = function (e) {
+                    previewImage.src = e.target.result;
+                    previewImage.style.display = "block";
+                    placeholderText.style.display = "none";
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    });
+    
+    </script>
+
+
+<button onclick="toggleMusic()" style="position:fixed;bottom:40px;right:40px;border-radius: 1000px;"> 
+  🎵 
+</button> 
+
+<audio id="bg-music" loop>
+  <source src="nhacnen.mp3" type="audio/mpeg">
+</audio>
+<script>
+  document.addEventListener("click", function playMusic() {
+    const music = document.getElementById("bg-music");
+    music.play();
+    document.removeEventListener("click", playMusic);
+  });
+</script>
+ 
+<script>
+  const music = document.getElementById("bg-music");
+  let isPlaying = false;
+
+  function toggleMusic(){
+    if(isPlaying){
+      music.pause();
+    }else{
+      music.play();
+    }
+    isPlaying = !isPlaying;
+  }
+</script>
+
+</body>
+</html>
